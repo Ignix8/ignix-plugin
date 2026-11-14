@@ -9,7 +9,7 @@
     {
       "name": "ignix",
       "source": "./",
-      "description": "Social media manager for Claude: schedule posts on 13 networks, automate Instagram DMs and comment-to-DM, run one inbox and read analytics."
+      "description": "Social media manager for Claude: schedule posts on all your networks, automate Instagram DMs and comment-to-DM, run one inbox and read analytics."
     }
   ]
 }

@@ -2,11 +2,11 @@
 
 [Ignix](https://ignix.social) is an all-in-one social media manager for creators, small businesses and agencies. This plugin connects Claude to your Ignix account and adds ready-made workflows, so you can plan, publish, answer and measure your social media in plain words.
 
-**Social media scheduler.** Plan and schedule posts, carousels, Reels and Stories on 13 networks (Instagram, Facebook, TikTok, YouTube, LinkedIn, X/Twitter, Threads, Pinterest, Bluesky, Reddit, Google Business Profile, Telegram and Discord) from one content calendar, with a posting queue and the best times to post.
+**Social media scheduler.** Plan and schedule posts, carousels, Reels and Stories on every major network (Instagram, Facebook, TikTok, YouTube, LinkedIn, X/Twitter, Threads, Pinterest, Bluesky, Google Business Profile, Telegram and Discord) from one content calendar, with a posting queue and the best times to post.
 
 **AI content in your brand voice.** Captions, hashtags, post ideas, images and a full month of drafts based on what works in your niche. Turn your best posts into new content for other networks.
 
-**Instagram DM automation.** Comment-to-DM (send a link by DM when someone comments a keyword), story replies, lead capture and chatbot flows for Instagram, Facebook Messenger, WhatsApp, Telegram and website live chat, plus broadcasts and drip sequences.
+**Instagram DM automation.** Comment-to-DM (send a link by DM when someone comments a keyword), story replies, lead capture and chatbot flows for Instagram, Facebook Messenger, WhatsApp, Telegram, VK communities and website live chat, plus broadcasts and drip sequences.
 
 **Unified inbox.** DMs, comments, mentions and reviews from every account in one place, with a CRM, tags, team assignment and approvals. Claude drafts the replies; you approve them.
 
