@@ -1,7 +1,7 @@
 {
   "name": "ignix",
   "displayName": "Ignix",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Social media manager for Claude: schedule posts on all your networks, automate Instagram DMs and comment-to-DM, run one inbox and read analytics.",
   "author": {
     "name": "Ignix",

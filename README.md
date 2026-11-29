@@ -23,6 +23,7 @@ Nothing is published, sent or charged without your OK.
 | Skill | What it does |
 |---|---|
 | `content-plan` | Plans a week, a campaign or a month of posts in your brand voice and leaves them ready as drafts or scheduled |
+| `growth-audit` | Compares your accounts with your niche, brings ideas that already work there and sets Ignix up with you, with a review a week later |
 | `performance-report` | Reads your analytics and explains, in plain language, what works and what to do next |
 | `inbox` | Works through your messages, comments and reviews, drafting replies you approve before anything is sent |
 | `comment-to-dm` | Builds "comment a keyword, get the link by DM" automations and other chatbot flows |
