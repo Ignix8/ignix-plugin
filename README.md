@@ -1,8 +1,10 @@
-# Ignix for Claude
+# Ignix — Social Media Management & Automation for Claude
 
 [Ignix](https://ignix.social) is an all-in-one social media manager for creators, small businesses and agencies. This plugin connects Claude to your Ignix account and adds ready-made workflows, so you can plan, publish, answer and measure your social media in plain words.
 
 **Social media scheduler.** Plan and schedule posts, carousels, Reels and Stories on every major network (Instagram, Facebook, TikTok, YouTube, LinkedIn, X/Twitter, Threads, Pinterest, Bluesky, Google Business Profile, Telegram and Discord) from one content calendar, with a posting queue and the best times to post.
+
+**Growth audit and guided setup.** Compare your connected accounts with your niche using real performance data, find content ideas, and work through setting up Ignix and scheduling your first posts. The included growth-audit skill guides the process stage by stage.
 
 **AI content in your brand voice.** Captions, hashtags, post ideas, images and a full month of drafts based on what works in your niche. Turn your best posts into new content for other networks.
 
@@ -13,6 +15,8 @@
 **Social media analytics.** Reach, engagement, follower growth and top posts per network, explained in plain language, with a shareable client report and social listening for brand mentions and sentiment.
 
 **Competitor and niche research.** Analyze any public Instagram, TikTok or YouTube account, see which posts beat its usual numbers and find the top reels in your niche.
+
+**Team and business workflows.** Coordinate team tasks and appointments, manage booking availability and work across client workspaces.
 
 **Also included:** a link-in-bio store for digital products, courses and memberships with 0% Ignix commission, appointment booking synced to Google Calendar, and one workspace per client for agencies.
 
@@ -33,6 +37,7 @@ Nothing is published, sent or charged without your OK.
 
 Ask Claude things like:
 
+- "Audit my social media growth, compare my results with my niche and help me set up Ignix."
 - "Plan next week's Instagram and TikTok posts for my coffee shop and schedule them at the best times."
 - "When someone comments GUIDE on my next post, DM them the link to my free guide."
 - "How did my accounts perform this month? Which post brought the most followers?"

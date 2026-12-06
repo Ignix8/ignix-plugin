@@ -1,8 +1,8 @@
 {
   "name": "ignix",
-  "displayName": "Ignix",
+  "displayName": "Ignix — Social Media Management & Automation",
   "version": "1.0.3",
-  "description": "Social media manager for Claude: schedule posts on all your networks, automate Instagram DMs and comment-to-DM, run one inbox and read analytics.",
+  "description": "Manage social media with Claude: schedule posts, automate Instagram DMs, audit growth, manage your inbox and track performance.",
   "author": {
     "name": "Ignix",
     "email": "support@ignix.social",
@@ -21,7 +21,18 @@
     "inbox",
     "analytics",
     "content-calendar",
-    "mcp"
+    "mcp",
+    "post-scheduler",
+    "social-media-management",
+    "instagram-automation",
+    "growth-audit",
+    "content-planning",
+    "facebook",
+    "youtube",
+    "linkedin",
+    "pinterest",
+    "threads",
+    "bluesky"
   ],
   "documentationUrl": "https://ignix.social/help/mcp",
   "supportUrl": "https://ignix.social/help",
