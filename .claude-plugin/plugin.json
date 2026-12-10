@@ -1,7 +1,7 @@
 {
   "name": "ignix",
-  "displayName": "Ignix — Social Media Management & Automation",
-  "version": "1.0.3",
+  "displayName": "Ignix",
+  "version": "1.0.4",
   "description": "Manage social media with Claude: schedule posts, automate Instagram DMs, audit growth, manage your inbox and track performance.",
   "author": {
     "name": "Ignix",
