@@ -19,6 +19,6 @@ Requires the Ignix connector. Ignix only works with an active plan: if a tool sa
 6. Finish with a table of what was created: account, date, opening line, status.
 
 Rules:
-- Tools that spend AI credits first return a quote (what they will do and the credits). Tell the user and wait for a yes before calling again with `confirm: true`.
+- Tools that spend AI credits first return a quote (what they will do and the credits). Tell the user and wait for a yes; then call `confirm_spend` with the quote's confirmToken.
 - Links go in the `buttons`/link fields, never pasted twice in the text.
 - Write in the language of the account's audience, not in the language of this conversation, unless told otherwise.

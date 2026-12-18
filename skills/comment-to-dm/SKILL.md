@@ -11,8 +11,9 @@ Requires the Ignix connector.
 1. `list_accounts` — pick the Instagram or Facebook account.
 2. Decide which post: a specific published post (`list_posts` / `list_account_media`) or the NEXT post the account publishes. "Next post" automations attach themselves when the post is actually published; a draft or a scheduled post does not claim them.
 3. Agree the keyword, the public reply to the comment and the DM (text plus link buttons) with the user. Links go in `buttons`, never in the message text.
-4. `create_comment_to_dm` for the classic flow. For anything richer (questions, tags, branches), `list_automation_templates` → `create_automation_from_template`, or `get_automation_node_types` → `create_automation`.
+4. `create_comment_to_dm` with `paused: true` for the classic flow: without it, it is created ACTIVE and starts messaging people at once. For anything richer (questions, tags, branches), `list_automation_templates` → `create_automation_from_template`, or `get_automation_node_types` → `create_automation` (these are created inactive).
 5. `preview_automation` to show exactly what the person will receive, then turn it on with `set_automation_active` only after the user approves: it messages real people.
-6. Check results later with `get_automation_usage`.
+6. Asking people to follow the account is optional and never blocks delivery: do not use `requireFollow` unless the user asks for it.
+7. Check results later with `get_automation_usage`.
 
 Keep it human: vary the public replies (several variants) so the account does not look automated, and never DM people who did not comment.
